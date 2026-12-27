@@ -15,24 +15,3 @@ I build things from time to time and share them here.
 ![AI Agents](https://img.shields.io/badge/AI_Agents-7c3aed?style=flat-square&logo=openai&logoColor=white)
 
 </div>
-
----
-
-## ⭐ Featured work
-
-### 🤖 [telegram-muse-bridge](https://github.com/morinohikari/telegram-muse-bridge)
-
-Connect your Muse to Telegram through your own bot.
-
-- Reliable file queue with claim leases and stale recovery
-- Photos, voice, audio, video and files — both ways
-- Typing indicator and Persian RTL support
-- Step-by-step Persian tutorial, from zero to a working bot
-
-### ✉️ [Mailify](https://webmail.morinohikari.cv)
-
-Free four-language webmail — Persian, English, Russian and Chinese — with AI summary, reply and translation, plus PWA and Android app.
-
----
-
-📩 **info@morinohikari.cv** · 🌐 **[morinohikari.cv](https://morinohikari.cv)**
