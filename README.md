@@ -51,9 +51,3 @@ Free four-language webmail — Persian, English, Russian and Chinese — with AI
 Working **Remote / Worldwide**. Have an idea? Message me:
 
 📩 **info@morinohikari.cv** · 🌐 **[morinohikari.cv](https://morinohikari.cv)**
-
-<div align="center">
-
-**MORI WAS HERE 🗿👍**
-
-</div>
