@@ -2,13 +2,12 @@
 
 # Hi, I'm Mori 👋
 
-### Independent developer building Telegram bots & Mini Apps, websites, and AI agents
+### Independent developer
 
-Complete, light, mobile-first products — built end to end, not templates.
+I build things from time to time and share them here.
 
 [![Website](https://img.shields.io/badge/Website-morinohikari.cv-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://morinohikari.cv)
 [![Email](https://img.shields.io/badge/Email-info%40morinohikari.cv-111827?style=for-the-badge&logo=gmail&logoColor=white)](mailto:info@morinohikari.cv)
-![Remote](https://img.shields.io/badge/Remote-Worldwide-2563eb?style=for-the-badge&logo=earth&logoColor=white)
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
@@ -35,19 +34,5 @@ Connect your Muse to Telegram through your own bot.
 Free four-language webmail — Persian, English, Russian and Chinese — with AI summary, reply and translation, plus PWA and Android app.
 
 ---
-
-## 🛠️ What I build
-
-| Service | What you get | Starting at |
-|---|---|---:|
-| **Telegram bots & Mini Apps** | Support, shop, monitoring and community bots; small bots can run serverless on Telegram's own cloud | **$150** |
-| **Websites & digital shops** | Fast, light on phones, multilingual | **$100** |
-| **AI agents** | Assistants wired into Telegram and the web | **$200** |
-
----
-
-## 🌍 Open to remote projects
-
-Working **Remote / Worldwide**. Have an idea? Message me:
 
 📩 **info@morinohikari.cv** · 🌐 **[morinohikari.cv](https://morinohikari.cv)**
